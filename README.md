@@ -1,4 +1,3 @@
-
 # Hi, I'm Moaaz Magdy 👋
 
 **Cairo, Egypt**  
@@ -16,19 +15,19 @@ Aspiring **Data / Business Analyst** with a strong focus on turning raw data int
 
 ## 🚀 Featured Projects
 
-### [E-Commerce CLV & Churn Analysis](https://github.com/MMS-21/Data-Analysis--Data-Visualization/tree/main/ecommerce-clv-churn)
+### [E-Commerce CLV & Churn Analysis](https://github.com/MMS-21/ecommerce-clv-churn)
 End-to-end customer analytics project covering EDA, RFM segmentation, CLV estimation, and churn risk identification. Includes export-ready lists of at-risk high-value customers.
 **Tools:** Python · pandas · RFM · CLV
 
-### [MelodyMart Performance Analysis](https://github.com/MMS-21/Data-Analysis--Data-Visualization/tree/main/MelodyMart%20Performance%20Analysis)
+### [MelodyMart Performance Analysis](https://github.com/MMS-21/Analytics-Projects/tree/main/MelodyMart%20Performance%20Analysis)
 Sales and inventory analysis focused on revenue optimization, top-performing cities, and product category trends.
 **Tools:** Power BI · DAX · Data Modeling
 
-### [Plant Co. Sales Performance 2022–2024](https://github.com/MMS-21/Data-Analysis--Data-Visualization/tree/main/Power%20BI%20Dashboard%20Plant%20Co.%20Performance%202022%20-%20204)
+### [Plant Co. Sales Performance 2022–2024](https://github.com/MMS-21/Analytics-Projects/tree/main/Power%20BI%20Dashboard%20Plant%20Co.%20Performance%202022%20-%20204)
 Interactive Power BI dashboard tracking YTD vs PYTD sales, gross profit, and country-level performance with custom DAX measures.
 **Tools:** Power BI · DAX · Time Intelligence
 
-### [King County House Sales Dashboard](https://github.com/MMS-21/Data-Analysis--Data-Visualization/tree/main/KING%20COUNTY%2C%20WASHINGTON%20HOUSE%20SALES%20DASHBOARD)
+### [King County House Sales Dashboard](https://github.com/MMS-21/Analytics-Projects/tree/main/KING%20COUNTY%2C%20WASHINGTON%20HOUSE%20SALES%20DASHBOARD)
 Tableau dashboard exploring housing prices, condition, view impact, and price distributions with interactive filters.
 **Tools:** Tableau · Data Visualization · Real Estate Analytics
 
@@ -66,5 +65,3 @@ Tableau dashboard exploring housing prices, condition, view impact, and price di
 
 ⭐️ From [MMS-21](https://github.com/MMS-21)
 
-
----
