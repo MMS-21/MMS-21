@@ -1,67 +1,35 @@
-# Hi, I'm Moaaz Magdy 👋
+# 👋 Hi, I'm Moaaz Magdy
 
-**Cairo, Egypt**  
-Aspiring **Data / Business Analyst** with a strong focus on turning raw data into clear, actionable insights.
+**Cairo, Egypt** · Data & Business Analyst building open-source agentic AI tools that turn e-commerce data into customer insights.
 
----
+## 🚀 Currently Building
 
-## 🔍 What I Do
+- [**ai-tell**](https://github.com/MMS-21/ai-tell) — Desktop app that audits documents for authorship provenance (stylometrics, hidden Unicode, metadata). Electron + React + FastAPI, with CI/CD and a local-only security model.
+- [**analytics-agent**](https://github.com/MMS-21/analytics-agent) — Pure-Python agentic analytics tool. Runs 12 deterministic functions against customer datasets, with a hand-rolled agent loop, test suite, and report quality gate. No LLM dependency in the tools.
 
-- **Data Analysis & Visualization** — SQL, Python (pandas, matplotlib, seaborn), Power BI, Tableau
-- **Customer & Business Insights** — RFM segmentation, CLV modeling, churn analysis, operational dashboards
-- **Project-Based Problem Solving** — I frame every analysis as a business project with a clear objective, methodology, and deliverable
+## 💼 Featured Work
 
----
+| Project | What it does | Tools |
+|---|---|---|
+| **ai-tell** | Document authorship transparency & revision tool with local AI analysis | Electron, React, FastAPI, TypeScript |
+| **analytics-agent** | Agentic data analytics: parse → execute → reflect → answer | Python, pandas, agent loop, 15 tests |
+| **ecommerce-clv-churn** | End-to-end RFM → CLV → churn pipeline with retention target lists | Python, scikit-learn, lifelines |
+| **A-B-test** | Statistical A/B test analysis: z-tests, confidence intervals, data validation | Python, scipy, pandas |
 
-## 🚀 Featured Projects
+## 🐍 Tech Stack
 
-### [E-Commerce CLV & Churn Analysis](https://github.com/MMS-21/ecommerce-clv-churn)
-End-to-end customer analytics project covering EDA, RFM segmentation, CLV estimation, and churn risk identification. Includes export-ready lists of at-risk high-value customers.
-**Tools:** Python · pandas · RFM · CLV
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4472C4?style=for-the-badge&logo=sqlite&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47847D?style=for-the-badge&logo=electron&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C200?style=for-the-badge&logo=powerbi&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 
-### [MelodyMart Performance Analysis](https://github.com/MMS-21/Analytics-Projects/tree/main/MelodyMart%20Performance%20Analysis)
-Sales and inventory analysis focused on revenue optimization, top-performing cities, and product category trends.
-**Tools:** Power BI · DAX · Data Modeling
+**Analytics:** pandas, numpy, scikit-learn, lifelines · **Viz:** matplotlib, seaborn · **Infra:** Git, GitHub Actions, Docker, Jupyter
 
-### [Plant Co. Sales Performance 2022–2024](https://github.com/MMS-21/Analytics-Projects/tree/main/Power%20BI%20Dashboard%20Plant%20Co.%20Performance%202022%20-%20204)
-Interactive Power BI dashboard tracking YTD vs PYTD sales, gross profit, and country-level performance with custom DAX measures.
-**Tools:** Power BI · DAX · Time Intelligence
+## 📫 Let's Connect
 
-### [King County House Sales Dashboard](https://github.com/MMS-21/Analytics-Projects/tree/main/KING%20COUNTY%2C%20WASHINGTON%20HOUSE%20SALES%20DASHBOARD)
-Tableau dashboard exploring housing prices, condition, view impact, and price distributions with interactive filters.
-**Tools:** Tableau · Data Visualization · Real Estate Analytics
-
----
-
-## 🛠️ Tech Stack
-
-| Category | Tools |
-|----------|-------|
-| Languages | Python, SQL, R |
-| Analytics | pandas, numpy, matplotlib, seaborn, Plotly |
-| BI & Visualization | Power BI, Tableau, Looker |
-| Databases | MySQL, SQL-based analysis |
-| Spreadsheets & Productivity | Excel, Google Sheets |
-| Other | Git, Jupyter Notebook |
-
----
-
-## 📌 Current Focus
-
-- Building an **agentic AI application** to automate and enhance data analytics tasks
-- Strengthening **genuine analytical skills** through real-world project work
-- Increasing **productivity** in data workflows using AI-assisted tooling
-- Deepening business analytics and project management expertise
-
----
-
-## 📫 Get in Touch
-
-- **LinkedIn:** *www.linkedin.com/in/moaaz-magdy*
-- **Email:** *moaz.magdy220@gmail.com*
-- **GitHub:** [@MMS-21](https://github.com/MMS-21)
-
----
-
-⭐️ From [MMS-21](https://github.com/MMS-21)
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/moaaz-magdy)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:moaz.magdy220@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-12100B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MMS-21)
