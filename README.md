@@ -1,5 +1,7 @@
 # 👋 Hi, I'm Moaaz Magdy
 
+[**View my portfolio →**](https://mms-21.github.io/)
+
 **Cairo, Egypt** · Data & Business Analyst building open-source agentic AI tools that turn e-commerce data into customer insights.
 
 ## 🚀 Currently Building
