@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="./assets/ascii-portrait.gif" width="320" alt="Animated blue ASCII portrait">
+  <img src="./assets/ascii-portrait.gif" width="320" align="middle" alt="Animated blue ASCII portrait">
+  <picture>
+    <source media="(max-width: 640px)" srcset="./assets/profile-terminal-mobile.svg">
+    <img src="./assets/profile-terminal.svg" width="500" align="middle" alt="Moaaz Magdy — Data and Business Analyst in Cairo, working with Python, SQL, TypeScript, R, Power BI, and agentic analytics tools.">
+  </picture>
 </p>
 
 <h1 align="center">Moaaz Magdy</h1>
