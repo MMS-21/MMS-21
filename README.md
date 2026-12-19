@@ -4,7 +4,7 @@
 
 <h1 align="center">Moaaz Magdy</h1>
 
-<p align="center"><em>Turning messy data into clear decisions, while keeping people at the heart of every story.</em></p>
+<p align="center"><em>Making things, breaking things, and occasionally getting it right.</em></p>
 <p align="center">Thanks for stopping by.</p>
 
 <p align="center">
