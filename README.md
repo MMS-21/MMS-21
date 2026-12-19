@@ -1,12 +1,17 @@
 <p align="center">
-  <img src="./assets/ascii-portrait.gif" width="320" align="middle" alt="Animated blue ASCII portrait">
-  <picture>
-    <source media="(max-width: 640px)" srcset="./assets/profile-terminal-mobile.svg">
-    <img src="./assets/profile-terminal.svg" width="500" align="middle" alt="Moaaz Magdy — Data and Business Analyst in Cairo, working with Python, SQL, TypeScript, R, Power BI, and agentic analytics tools.">
-  </picture>
+  <img src="./assets/ascii-portrait.gif" width="320" alt="Animated blue ASCII portrait">
 </p>
 
-[**Portfolio ↗**](https://mms-21.github.io/) · [LinkedIn](https://www.linkedin.com/in/moaaz-magdy) · [Email](mailto:moaz.magdy220@gmail.com)
+<h1 align="center">Moaaz Magdy</h1>
+
+<p align="center"><em>Turning messy data into clear decisions, while keeping people at the heart of every story.</em></p>
+<p align="center">Thanks for stopping by.</p>
+
+<p align="center">
+  <a href="https://mms-21.github.io/"><strong>Portfolio ↗</strong></a> ·
+  <a href="https://www.linkedin.com/in/moaaz-magdy">LinkedIn</a> ·
+  <a href="mailto:moaz.magdy220@gmail.com">Email</a>
+</p>
 
 ### `ls featured/`
 
