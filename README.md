@@ -16,6 +16,6 @@
 <p align="center">
   <picture>
     <source media="(max-width: 640px)" srcset="./assets/profile-terminal-mobile.svg">
-    <img src="./assets/profile-terminal.svg" width="100%" alt="Moaaz Magdy — Data and Business Analyst in Cairo, working with Python, SQL, TypeScript, R, Power BI, and agentic analytics tools.">
+    <img src="./assets/profile-terminal.svg" width="500" alt="Moaaz Magdy — Data and Business Analyst in Cairo, working with Python, SQL, TypeScript, R, Power BI, and agentic analytics tools.">
   </picture>
 </p>
