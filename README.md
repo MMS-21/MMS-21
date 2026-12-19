@@ -10,7 +10,7 @@
 <p align="center">
   <a href="https://mms-21.github.io/"><img src="./assets/portfolio-icon.png" width="32" height="32" alt="Portfolio"></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/moaaz-magdy"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="32" height="32" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/moaaz-magdy"><img src="./assets/linkedin-icon.svg" width="64" height="64" alt="LinkedIn"></a>
   &nbsp;&nbsp;&nbsp;
   <a href="mailto:moaz.magdy220@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="32" height="32" alt="Email"></a>
 </p>
