@@ -2,7 +2,9 @@
   <img src="./assets/ascii-portrait.gif" width="368" alt="Animated blue ASCII portrait">
 </p>
 
-<h1 align="center">Moaaz Magdy</h1>
+<p align="center"><strong><font size="6">Moaaz Magdy</font></strong></p>
+
+<p align="center"><em>Making things, breaking things, and occasionally getting it right.</em></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/moaaz-magdy"><img src="./assets/linkedin-icon.svg" width="64" height="64" alt="LinkedIn"></a>
